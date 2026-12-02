@@ -1,0 +1,22 @@
+{
+  "title": "Brazil BCB Macro & FX Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "seriesKeys": {
+      "title": "Macro Series Keys",
+      "type": "array",
+      "description": "Indicator keys to fetch from Banco Central SGS API: SELIC, IPCA, CDI, USD_PTAX, EUR_PTAX, IGPM.",
+      "editor": "stringList",
+      "default": ["SELIC", "IPCA", "CDI", "USD_PTAX", "EUR_PTAX", "IGPM"]
+    },
+    "lastN": {
+      "title": "Observations per Series",
+      "type": "integer",
+      "description": "Number of latest historical data points to fetch per indicator (minimum 2 to compute deltas).",
+      "default": 12,
+      "minimum": 2,
+      "maximum": 60
+    }
+  }
+}
