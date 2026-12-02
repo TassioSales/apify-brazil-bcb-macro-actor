@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "brazil-bcb-macro-fx-scraper",
+  "title": "Brazil Central Bank (BCB) Macro & FX Intelligence Scraper",
+  "description": "Extract official Brazilian macroeconomic indicators and FX rates (SELIC, IPCA, CDI, USD PTAX, EUR PTAX, IGP-M) directly from Banco Central do Brasil SGS API with period-over-period change calculations.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
