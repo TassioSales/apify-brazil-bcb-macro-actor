@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Brazil BCB Macro & FX Output",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Brazil BCB Macro Indicators Overview",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
