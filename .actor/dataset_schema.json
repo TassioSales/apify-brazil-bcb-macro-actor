@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Brazil BCB Macro Indicators Overview",
+      "transformation": {
+        "fields": [
+          "indicator_key",
+          "series_code",
+          "name",
+          "unit",
+          "latest_date",
+          "latest_value",
+          "prev_value",
+          "pct_change",
+          "source_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "indicator_key": { "label": "Key", "format": "text" },
+          "series_code": { "label": "BCB Code", "format": "number" },
+          "name": { "label": "Indicator", "format": "text" },
+          "unit": { "label": "Unit", "format": "text" },
+          "latest_date": { "label": "Latest Date", "format": "text" },
+          "latest_value": { "label": "Latest Value", "format": "number" },
+          "prev_value": { "label": "Previous Value", "format": "number" },
+          "pct_change": { "label": "Change (%)", "format": "number" },
+          "source_url": { "label": "API Source", "format": "link" }
+        }
+      }
+    }
+  }
+}
